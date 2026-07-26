@@ -1,0 +1,20 @@
+# Recall — Root
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+*.db
+
+# Node
+node_modules/
+dist/
+.env
+
+# Rust / Tauri
+target/
+Cargo.lock
